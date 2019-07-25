@@ -24,4 +24,4 @@ The method for downloading [MB-200 Dumps PDF](https://www.realexamdumps.com/micr
 
 **Training Section**
 
-Once you go through the study material with full concentration you will be able to appear in your exam and pass it. But you can still improve your performance through online training for your exam effort. This online testing engine can be taken as exam simulator which will progress your knowledge about the field and the exam set-up. If you want any further info you can interaction us any time at info@realexamdumps.com
+Once you go through the study material with full concentration you will be able to appear in your exam and pass it. But you can still improve your performance through online training for your exam effort. This online testing engine can be taken as exam simulator which will progress your knowledge about the field and the exam set-up. If you want any further info you can interaction us any time at [info@realexamdumps.com](https://youtu.be/dRekerDFSHc)
